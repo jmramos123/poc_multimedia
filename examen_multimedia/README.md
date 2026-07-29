@@ -1,1 +1,1 @@
-Prueba se concepto de un objeto el cual interactua con el Entorno
+Prueba se concepto de un objeto el cual interactua con el entorno
